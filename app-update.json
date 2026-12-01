@@ -1,24 +1,20 @@
 ﻿{
-    "latestVersion":  "1.8.6.1",
+    "latestVersion":  "1.8.6.2",
     "downloadUrl":  "https://raw.githubusercontent.com/hamza-sohail-mughal/ExeErp2025/main/Erp%202026-AnyCPU_Debug-SetupFiles/Erp%202026.msi",
-    "updatedAt":  "2026-11-24",
+    "updatedAt":  "2026-12-01",
     "releaseNotesLines":  [
-                              "Bank receipt voucher aur master accounts management ko behtar banaya gaya hai:",
+                              "Sale item search aur user-wise controls ko behtar banaya gaya hai:",
                               "",
-                              "- Bank receipt voucher par Transaction No. ab direct ledger ke Particular mein merge hota hai taa-ke customer aur bank dono ledgers / printouts mein transaction number show ho.",
-                              "- Bank receipt voucher update aur save par duplicate transaction number ki validation aur clean reload handling add ki gayi hai.",
-                              "- Master accounts (Banks, Suppliers, Other Accounts, Expenses) mein Active/Inactive status support aur transactions dropdowns mein sirf active accounts ki display behtar ki gayi hai.",
+                              "- Item search mein purchase rate ko item name ke saath dikhane ka user-wise option add kiya gaya hai.",
+                              "- Bonus Qty aur Rack No columns add kiye gaye hain; Shop Info se dono columns ko separately show/hide kiya ja sakta hai.",
+                              "- Har user ke liye Allow Pending Items permission add ki gayi hai. Default ON hai; OFF user Sale screen par items pending mark ya pass nahi kar sakta.",
+                              "- Shop Info ki per-user settings grid ke headers aur controls ko readable banaya gaya hai.",
                               "",
-                              "Pichli Update (1.8.6.0):",
-                              "- A4 aur A5 invoices ke liye Classic aur Compact format selector add kiya gaya hai.",
-                              "- Compact header paper space bachata hai aur shop, invoice aur customer information ko clear layout mein dikhata hai.",
-                              "- Shop logo ab compact format mein shop name ke saath left side par inline show hota hai.",
-                              "- Item-name font size, live preview zoom aur header repeat controls add kiye gaye hain.",
-                              "- Shop/Invoice aur Bill To sections ko har page par separately repeat karne ki facility di gayi hai.",
-                              "- Sale screen ki user settings database mein move ki gayi hain taa-ke software update ke baad settings reset na hon.",
-                              "- Invoice format saving, database migrations aur template defaults ke errors fix kiye gaye hain.",
+                              "Pichli Update (1.8.6.1):",
+                              "- Bank receipt voucher par Transaction No. ledger particulars mein show hota hai.",
+                              "- Duplicate transaction number validation aur master accounts Active/Inactive support add ki gayi thi.",
                               "",
-                              "Update Date: 24-11-2026"
+                              "Update Date: 01-12-2026"
                           ],
-    "releaseNotes":  "Bank receipt voucher aur master accounts management ko behtar banaya gaya hai:\r\n\r\n- Bank receipt voucher par Transaction No. ab direct ledger ke Particular mein merge hota hai taa-ke customer aur bank dono ledgers / printouts mein transaction number show ho.\r\n- Bank receipt voucher update aur save par duplicate transaction number ki validation aur clean reload handling add ki gayi hai.\r\n- Master accounts (Banks, Suppliers, Other Accounts, Expenses) mein Active/Inactive status support aur transactions dropdowns mein sirf active accounts ki display behtar ki gayi hai.\r\n\r\nPichli Update (1.8.6.0):\r\n- A4 aur A5 invoices ke liye Classic aur Compact format selector add kiya gaya hai.\r\n- Compact header paper space bachata hai aur shop, invoice aur customer information ko clear layout mein dikhata hai.\r\n- Shop logo ab compact format mein shop name ke saath left side par inline show hota hai.\r\n- Item-name font size, live preview zoom aur header repeat controls add kiye gaye hain.\r\n- Shop/Invoice aur Bill To sections ko har page par separately repeat karne ki facility di gayi hai.\r\n- Sale screen ki user settings database mein move ki gayi hain taa-ke software update ke baad settings reset na hon.\r\n- Invoice format saving, database migrations aur template defaults ke errors fix kiye gaye hain.\r\n\r\nUpdate Date: 24-11-2026"
+    "releaseNotes":  "Sale item search aur user-wise controls ko behtar banaya gaya hai:\r\n\r\n- Item search mein purchase rate ko item name ke saath dikhane ka user-wise option add kiya gaya hai.\r\n- Bonus Qty aur Rack No columns add kiye gaye hain; Shop Info se dono columns ko separately show/hide kiya ja sakta hai.\r\n- Har user ke liye Allow Pending Items permission add ki gayi hai. Default ON hai; OFF user Sale screen par items pending mark ya pass nahi kar sakta.\r\n- Shop Info ki per-user settings grid ke headers aur controls ko readable banaya gaya hai.\r\n\r\nPichli Update (1.8.6.1):\r\n- Bank receipt voucher par Transaction No. ledger particulars mein show hota hai.\r\n- Duplicate transaction number validation aur master accounts Active/Inactive support add ki gayi thi.\r\n\r\nUpdate Date: 01-12-2026"
 }
