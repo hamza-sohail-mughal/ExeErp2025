@@ -1,20 +1,18 @@
 ﻿{
-    "latestVersion":  "1.8.6.3",
+    "latestVersion":  "1.8.6.4",
     "downloadUrl":  "https://raw.githubusercontent.com/hamza-sohail-mughal/ExeErp2025/main/Erp%202026-AnyCPU_Debug-SetupFiles/Erp%202026.msi",
-    "updatedAt":  "2026-12-01",
+    "updatedAt":  "2026-12-02",
     "releaseNotesLines":  [
-                              "Sale item search aur user-wise controls ko behtar banaya gaya hai:",
+                              "Sale item searching ko zyada clear aur flexible banaya gaya hai:",
                               "",
-                              "- Item search mein purchase rate ko item name ke saath dikhane ka user-wise option add kiya gaya hai.",
-                              "- Bonus Qty aur Rack No columns add kiye gaye hain; Shop Info se dono columns ko separately show/hide kiya ja sakta hai.",
-                              "- Har user ke liye Allow Pending Items permission add ki gayi hai. Default ON hai; OFF user Sale screen par items pending mark ya pass nahi kar sakta.",
-                              "- Shop Info ki per-user settings grid ke headers aur controls ko readable banaya gaya hai.",
+                              "- Shop Info > Sale Screen mein Multi-word Search ka naya option add kiya gaya hai. Yeh default ON hai.",
+                              "- Multi-word Search se alag-alag likhe hue words kisi bhi order mein match ho sakte hain. Misal: \"chain ket gmc\" se \"Chain Ket CD70 GMC\" mil jayega.",
+                              "- \"Starts With\" option ka naam short aur asaan kar diya gaya hai: \"Search sirf naam/code ke shuru se karein\".",
+                              "- \"Starts With\" ON ho to Multi-word Search automatically disable ho jata hai, taake dono search modes mein confusion na ho.",
+                              "- Search settings Shop Info mein save hoti hain aur Sale item-search screen par apply hoti hain.",
                               "",
-                              "Pichli Update (1.8.6.1):",
-                              "- Bank receipt voucher par Transaction No. ledger particulars mein show hota hai.",
-                              "- Duplicate transaction number validation aur master accounts Active/Inactive support add ki gayi thi.",
-                              "",
-                              "Update Date: 01-12-2026"
+                              "Version: 1.8.6.4",
+                              "Update Date: 02-12-2026"
                           ],
-    "releaseNotes":  "Sale item search aur user-wise controls ko behtar banaya gaya hai:\r\n\r\n- Item search mein purchase rate ko item name ke saath dikhane ka user-wise option add kiya gaya hai.\r\n- Bonus Qty aur Rack No columns add kiye gaye hain; Shop Info se dono columns ko separately show/hide kiya ja sakta hai.\r\n- Har user ke liye Allow Pending Items permission add ki gayi hai. Default ON hai; OFF user Sale screen par items pending mark ya pass nahi kar sakta.\r\n- Shop Info ki per-user settings grid ke headers aur controls ko readable banaya gaya hai.\r\n\r\nPichli Update (1.8.6.1):\r\n- Bank receipt voucher par Transaction No. ledger particulars mein show hota hai.\r\n- Duplicate transaction number validation aur master accounts Active/Inactive support add ki gayi thi.\r\n\r\nUpdate Date: 01-12-2026"
+    "releaseNotes":  "Sale item searching ko zyada clear aur flexible banaya gaya hai:\r\n\r\n- Shop Info > Sale Screen mein Multi-word Search ka naya option add kiya gaya hai. Yeh default ON hai.\r\n- Multi-word Search se alag-alag likhe hue words kisi bhi order mein match ho sakte hain. Misal: \"chain ket gmc\" se \"Chain Ket CD70 GMC\" mil jayega.\r\n- \"Starts With\" option ka naam short aur asaan kar diya gaya hai: \"Search sirf naam/code ke shuru se karein\".\r\n- \"Starts With\" ON ho to Multi-word Search automatically disable ho jata hai, taake dono search modes mein confusion na ho.\r\n- Search settings Shop Info mein save hoti hain aur Sale item-search screen par apply hoti hain.\r\n\r\nVersion: 1.8.6.4\r\nUpdate Date: 02-12-2026"
 }
