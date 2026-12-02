@@ -8,10 +8,10 @@
     <ROW Property="ARPPRODUCTICON" Value="AccountrixFlowIcon.exe" Type="8"/>
     <ROW Property="CTRLS" Value="2"/>
     <ROW Property="Manufacturer" Value="AccountrixFlow.com"/>
-    <ROW Property="ProductCode" Value="2057:{7B94E946-6D5A-4D66-A38F-F24C8050BC96} " Type="16"/>
+    <ROW Property="ProductCode" Value="2057:{68D9BF59-C52B-45AE-AB94-01573508888B} " Type="16"/>
     <ROW Property="ProductLanguage" Value="1033"/>
     <ROW Property="ProductName" Value="Erp"/>
-    <ROW Property="ProductVersion" Value="1.8.6.5" Options="32"/>
+    <ROW Property="ProductVersion" Value="1.8.6.6" Options="32"/>
     <ROW Property="RUNAPPLICATION" Value="1" Type="4"/>
     <ROW Property="SecureCustomProperties" Value="OLDPRODUCTS;AI_NEWERPRODUCTFOUND"/>
     <ROW Property="UpgradeCode" Value="{73FBD286-545B-4C1A-9475-0DFCC3F3C27A}"/>
@@ -70,51 +70,48 @@
   <COMPONENT cid="caphyon.advinst.msicomp.MsiCompsComponent">
     <ROW Component="APPDIR" ComponentId="{582D1776-FFCE-4C00-91E2-E51B86303BB2}" Directory_="APPDIR" Attributes="0"/>
     <ROW Component="AccountrixFlow.exe" ComponentId="{D84D76D5-6EDB-469D-A9A1-2C7FF0F9474A}" Directory_="APPDIR" Attributes="0" KeyPath="AccountrixFlow.exe"/>
-    <ROW Component="AccountrixFlow.exe.config" ComponentId="{78E5597D-022C-4F84-AE87-B67AFF3756A3}" Directory_="APPDIR" Attributes="0" KeyPath="AccountrixFlow.exe.config" Type="0"/>
-    <ROW Component="AshUsercontrol.dll" ComponentId="{7365DFF3-5476-48DB-8312-26BBF587FA3C}" Directory_="APPDIR" Attributes="0" KeyPath="AshUsercontrol.dll"/>
-    <ROW Component="AxShockwaveFlashObjects.dll" ComponentId="{D50842E5-1374-4DF4-B4B7-6C1685004EC6}" Directory_="APPDIR" Attributes="0" KeyPath="AxShockwaveFlashObjects.dll"/>
-    <ROW Component="CRVsPackageLib.dll" ComponentId="{382E76A7-A405-4DC2-B577-60C0448E3E7B}" Directory_="APPDIR" Attributes="0" KeyPath="CRVsPackageLib.dll"/>
+    <ROW Component="AccountrixFlow.exe.config" ComponentId="{31D6AE33-C45C-47BF-9CA7-EBF86F1754BC}" Directory_="APPDIR" Attributes="0" KeyPath="AccountrixFlow.exe.config" Type="0"/>
+    <ROW Component="AshUsercontrol.dll" ComponentId="{FF9CCF5B-99CD-4189-B685-8E90CD2F09CF}" Directory_="APPDIR" Attributes="0" KeyPath="AshUsercontrol.dll"/>
+    <ROW Component="AxShockwaveFlashObjects.dll" ComponentId="{9AF05E35-634A-4CB3-A660-B9D390F3F8A1}" Directory_="APPDIR" Attributes="0" KeyPath="AxShockwaveFlashObjects.dll"/>
+    <ROW Component="CRVsPackageLib.dll" ComponentId="{6E02E7B7-92C0-4A55-8F6C-08E96C52C76B}" Directory_="APPDIR" Attributes="0" KeyPath="CRVsPackageLib.dll"/>
     <ROW Component="ClaimReport.cs" ComponentId="{6F191740-0400-4936-A99D-0E5264D5FB9A}" Directory_="ClaimReports_Dir" Attributes="0" KeyPath="ClaimReport.rpt" Type="0"/>
-    <ROW Component="CrystalDecisions.CrystalReports.Design.dll" ComponentId="{152151BB-C3D9-4368-AE8E-AD6CDCB326DD}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.CrystalReports.Design.dll"/>
-    <ROW Component="CrystalDecisions.CrystalReports.Engine.dll" ComponentId="{D1623AD7-841D-4151-B911-F2E9A84A21E8}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.CrystalReports.Engine.dll"/>
-    <ROW Component="CrystalDecisions.Data.AdoDotNetInterop.dll" ComponentId="{BB26410E-1D8E-42AE-824B-B8BD3BCE14B9}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.Data.AdoDotNetInterop.dll"/>
-    <ROW Component="CrystalDecisions.ReportAppServer.DataSetConversion.dll" ComponentId="{91100786-4D81-4A08-BEDC-7043A7AC5601}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.ReportAppServer.DataSetConversion.dll"/>
-    <ROW Component="CrystalDecisions.ReportSource.dll" ComponentId="{23AFA828-69F6-45F7-A518-E9A20C588C73}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.ReportSource.dll"/>
-    <ROW Component="CrystalDecisions.Shared.dll" ComponentId="{28BE0FC8-56D3-425C-AABE-697E36E925D0}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.Shared.dll"/>
-    <ROW Component="CrystalDecisions.VSDesigner.dll" ComponentId="{70C76A79-EFE4-44BE-927A-3067B3688942}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.VSDesigner.dll"/>
-    <ROW Component="CrystalDecisions.Web.dll" ComponentId="{D8566971-093E-44C9-A471-089A9BD7B814}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.Web.dll"/>
-    <ROW Component="CrystalDecisions.Windows.Forms.dll" ComponentId="{B1692FF5-5334-4CBF-95DC-3BEF7B04A4D9}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.Windows.Forms.dll"/>
-    <ROW Component="EntityFramework.SqlServer.dll" ComponentId="{DB9F3281-86F6-4DAC-9D58-5985E8E71034}" Directory_="APPDIR" Attributes="0" KeyPath="EntityFramework.SqlServer.dll"/>
-    <ROW Component="EntityFramework.dll" ComponentId="{E17A75B8-3611-42CA-A125-73AB90FF8977}" Directory_="APPDIR" Attributes="0" KeyPath="EntityFramework.dll"/>
-    <ROW Component="EnvDTE.dll" ComponentId="{376EF857-421A-4C54-A352-687B72CDD30A}" Directory_="APPDIR" Attributes="0" KeyPath="EnvDTE.dll"/>
-    <ROW Component="EnvDTE80.dll" ComponentId="{F9819E53-3B98-4C36-9C15-D4885FAD4779}" Directory_="APPDIR" Attributes="0" KeyPath="EnvDTE80.dll"/>
-    <ROW Component="ExcelDataReader.DataSet.dll" ComponentId="{33121348-FBE4-4FBA-B633-DCAB19CBE425}" Directory_="APPDIR" Attributes="0" KeyPath="ExcelDataReader.DataSet.dll"/>
-    <ROW Component="ExcelDataReader.dll" ComponentId="{A7117F59-EF7F-4C70-ADB4-BBC94C0F3C07}" Directory_="APPDIR" Attributes="0" KeyPath="ExcelDataReader.dll"/>
+    <ROW Component="CrystalDecisions.CrystalReports.Design.dll" ComponentId="{0C1D4A1B-821C-44C6-A48D-C13A7940974E}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.CrystalReports.Design.dll"/>
+    <ROW Component="CrystalDecisions.CrystalReports.Engine.dll" ComponentId="{1511AC67-89B0-42D6-B9EF-9540EAAD4077}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.CrystalReports.Engine.dll"/>
+    <ROW Component="CrystalDecisions.Data.AdoDotNetInterop.dll" ComponentId="{DB9B116C-FC5D-467C-8774-A22324DB22E8}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.Data.AdoDotNetInterop.dll"/>
+    <ROW Component="CrystalDecisions.ReportAppServer.DataSetConversion.dll" ComponentId="{03A5B856-F9BB-47DA-981D-F6CC34714336}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.ReportAppServer.DataSetConversion.dll"/>
+    <ROW Component="CrystalDecisions.ReportSource.dll" ComponentId="{B75A71EA-EBF2-462E-9ADB-E841E81CE364}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.ReportSource.dll"/>
+    <ROW Component="CrystalDecisions.Shared.dll" ComponentId="{78F38430-8998-4633-B307-F6277176AC80}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.Shared.dll"/>
+    <ROW Component="CrystalDecisions.VSDesigner.dll" ComponentId="{2B448950-45BB-4C92-BDBF-A4A1B608E26C}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.VSDesigner.dll"/>
+    <ROW Component="CrystalDecisions.Web.dll" ComponentId="{6632F3C7-5B4D-4136-A673-F61B0C6A2D8D}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.Web.dll"/>
+    <ROW Component="CrystalDecisions.Windows.Forms.dll" ComponentId="{324A2FC8-CE62-4193-9246-360BAE4A204A}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.Windows.Forms.dll"/>
+    <ROW Component="EntityFramework.SqlServer.dll" ComponentId="{A0478B84-0169-4892-938B-5EA26B7713A6}" Directory_="APPDIR" Attributes="0" KeyPath="EntityFramework.SqlServer.dll"/>
+    <ROW Component="EntityFramework.dll" ComponentId="{9E46EC40-D9AC-4B1B-AB59-6F647B8E7C13}" Directory_="APPDIR" Attributes="0" KeyPath="EntityFramework.dll"/>
+    <ROW Component="EnvDTE.dll" ComponentId="{B81E7C70-2F8E-4F54-8A87-CCF41A0B49D4}" Directory_="APPDIR" Attributes="0" KeyPath="EnvDTE.dll"/>
+    <ROW Component="EnvDTE80.dll" ComponentId="{E96EAB4D-4AB2-4A09-88A1-FDAE41B9FCE5}" Directory_="APPDIR" Attributes="0" KeyPath="EnvDTE80.dll"/>
+    <ROW Component="ExcelDataReader.DataSet.dll" ComponentId="{7ADCED60-7E67-4751-923A-877BCAF7D627}" Directory_="APPDIR" Attributes="0" KeyPath="ExcelDataReader.DataSet.dll"/>
+    <ROW Component="ExcelDataReader.dll" ComponentId="{FAF7FC89-E869-48A9-B545-7B9A54F04421}" Directory_="APPDIR" Attributes="0" KeyPath="ExcelDataReader.dll"/>
     <ROW Component="ForecastDetail.cs" ComponentId="{B90C5BB7-B916-4937-AAB3-B003E3BDCA77}" Directory_="Forecast_Dir" Attributes="0" KeyPath="ForecastDetail.rpt" Type="0"/>
     <ROW Component="GodownStockTransferBill.cs" ComponentId="{C6110431-A532-40C1-AD9E-E86C6AA81B89}" Directory_="GodownsReports_Dir" Attributes="0" KeyPath="GodownStockTransferBill.rpt" Type="0"/>
-    <ROW Component="Microsoft.VisualStudio.OLE.Interop.dll" ComponentId="{F5E5F920-8283-4D9E-BC3E-0CF81AEF160D}" Directory_="APPDIR" Attributes="0" KeyPath="Microsoft.VisualStudio.OLE.Interop.dll"/>
-    <ROW Component="Microsoft.VisualStudio.Shell.Interop.dll" ComponentId="{139A4AA3-A6B6-411A-9DD4-2792FA0EA3DC}" Directory_="APPDIR" Attributes="0" KeyPath="Microsoft.VisualStudio.Shell.Interop.dll"/>
-    <ROW Component="Microsoft.VisualStudio.TextManager.Interop.dll" ComponentId="{DD8DE9C7-9885-4818-91B5-BAB86868F52C}" Directory_="APPDIR" Attributes="0" KeyPath="Microsoft.VisualStudio.TextManager.Interop.dll"/>
-    <ROW Component="Microsoft.Web.WebView2.Core.dll" ComponentId="{17F5CCDD-BA00-4E7E-86ED-1077336C46B6}" Directory_="APPDIR" Attributes="0" KeyPath="Microsoft.Web.WebView2.Core.dll"/>
-    <ROW Component="Microsoft.Web.WebView2.WinForms.dll" ComponentId="{B63A9036-6541-48E5-A9DE-82DC84830B79}" Directory_="APPDIR" Attributes="0" KeyPath="Microsoft.Web.WebView2.WinForms.dll"/>
-    <ROW Component="Newtonsoft.Json.dll" ComponentId="{6BE0FE27-4FA4-44E5-8109-1A6223C8044E}" Directory_="APPDIR" Attributes="0" KeyPath="Newtonsoft.Json.dll"/>
-    <ROW Component="PdfSharpgdi.dll" ComponentId="{7F79F5DC-E2D5-447C-A159-DE100C8E413B}" Directory_="APPDIR" Attributes="0" KeyPath="PdfSharpgdi.dll"/>
+    <ROW Component="Microsoft.Web.WebView2.Core.dll" ComponentId="{F63973AA-BCC0-40D9-AF8F-2E07958C3F26}" Directory_="APPDIR" Attributes="0" KeyPath="Microsoft.Web.WebView2.Core.dll"/>
+    <ROW Component="Microsoft.Web.WebView2.WinForms.dll" ComponentId="{3B363CFD-9613-4E4A-954D-C102F0101175}" Directory_="APPDIR" Attributes="0" KeyPath="Microsoft.Web.WebView2.WinForms.dll"/>
+    <ROW Component="Newtonsoft.Json.dll" ComponentId="{83281476-526D-4CEC-B5F3-3FADC07F95E1}" Directory_="APPDIR" Attributes="0" KeyPath="Newtonsoft.Json.dll"/>
+    <ROW Component="PdfSharpgdi.dll" ComponentId="{C11B1F9A-5976-4939-84B7-945199CFE9DC}" Directory_="APPDIR" Attributes="0" KeyPath="PdfSharpgdi.dll"/>
     <ROW Component="ProcessControlDetailReport.cs" ComponentId="{BFB9E5A6-5C70-4D42-BE93-70E10E55AD4A}" Directory_="ProcessControlReports_Dir" Attributes="0" KeyPath="ProcessControlDetailReport.rpt" Type="0"/>
     <ROW Component="ProductInformation" ComponentId="{67098D12-CC8C-4477-A06D-5E4DF5B842F3}" Directory_="APPDIR" Attributes="4" KeyPath="Version"/>
-    <ROW Component="QRCoder.dll" ComponentId="{A056C1DA-D229-471E-AFF6-01CFB43F9399}" Directory_="APPDIR" Attributes="0" KeyPath="QRCoder.dll"/>
-    <ROW Component="QuestPDF.dll" ComponentId="{8B65FA02-8122-41AA-B1BF-CEB2EABC89A4}" Directory_="APPDIR" Attributes="0" KeyPath="QuestPDF.dll"/>
-    <ROW Component="QuestPdfSkia.dll" ComponentId="{F8C41CEE-8615-4E8B-A1EA-C333351C04D4}" Directory_="APPDIR" Attributes="0" KeyPath="QuestPdfSkia.dll"/>
+    <ROW Component="QRCoder.dll" ComponentId="{524B3E34-B23C-4B27-B293-11DBA0E2FE4C}" Directory_="APPDIR" Attributes="0" KeyPath="QRCoder.dll"/>
+    <ROW Component="QuestPDF.dll" ComponentId="{553731FA-A0DB-4EB6-8A9E-6332B0C2D47E}" Directory_="APPDIR" Attributes="0" KeyPath="QuestPDF.dll"/>
+    <ROW Component="QuestPdfSkia.dll" ComponentId="{97A5130C-9514-4345-9553-6DF0D3D18B90}" Directory_="APPDIR" Attributes="0" KeyPath="QuestPdfSkia.dll"/>
     <ROW Component="SHORTCUTDIR" ComponentId="{31DC244F-48B0-459F-9A7D-5DC517B643B7}" Directory_="SHORTCUTDIR" Attributes="0"/>
-    <ROW Component="ShockwaveFlashObjects.dll" ComponentId="{A56F9E51-835C-41FF-947C-7BC99F1C682D}" Directory_="APPDIR" Attributes="0" KeyPath="ShockwaveFlashObjects.dll"/>
-    <ROW Component="SpellNumber.dll" ComponentId="{80667084-7A13-4814-8AEC-10F09DF9A77D}" Directory_="APPDIR" Attributes="0" KeyPath="SpellNumber.dll"/>
-    <ROW Component="System.Numerics.Vectors.dll" ComponentId="{C5D57883-979E-45A0-A5C6-CAAA71278DA6}" Directory_="APPDIR" Attributes="0" KeyPath="System.Numerics.Vectors.dll"/>
-    <ROW Component="VSLangProj.dll" ComponentId="{3FF082C6-731D-425C-8789-3AAA7C192457}" Directory_="APPDIR" Attributes="0" KeyPath="VSLangProj.dll"/>
-    <ROW Component="VsWebSite.Interop.dll" ComponentId="{6E46F634-2922-4DE0-A801-62284DF98985}" Directory_="APPDIR" Attributes="0" KeyPath="VsWebSite.Interop.dll"/>
-    <ROW Component="WebView2Loader.dll" ComponentId="{98D34D93-D201-440F-8D26-BDC029878B78}" Directory_="APPDIR" Attributes="0" KeyPath="WebView2Loader.dll"/>
-    <ROW Component="Z.EntityFramework.Extensions.dll" ComponentId="{F268607A-5934-4F79-896C-A552081F0C60}" Directory_="APPDIR" Attributes="0" KeyPath="Z.EntityFramework.Extensions.dll"/>
-    <ROW Component="Z.EntityFramework.Plus.EF6.dll" ComponentId="{C6E56B96-BC2D-4C2C-BFE8-2D368793EE6A}" Directory_="APPDIR" Attributes="0" KeyPath="Z.EntityFramework.Plus.EF6.dll"/>
-    <ROW Component="Z.Expressions.Eval.dll" ComponentId="{C015EFD2-3190-4769-97EC-4E6E8FDB68ED}" Directory_="APPDIR" Attributes="0" KeyPath="Z.Expressions.Eval.dll"/>
-    <ROW Component="Zen.Barcode.Core.dll" ComponentId="{C5856874-0186-47E1-BEB4-53C950684678}" Directory_="APPDIR" Attributes="0" KeyPath="Zen.Barcode.Core.dll"/>
+    <ROW Component="ShockwaveFlashObjects.dll" ComponentId="{945E3355-0B67-498D-85D7-9CF8C268FDB2}" Directory_="APPDIR" Attributes="0" KeyPath="ShockwaveFlashObjects.dll"/>
+    <ROW Component="SpellNumber.dll" ComponentId="{B0A16F81-67C7-4BD3-AE4A-770E3951B5F9}" Directory_="APPDIR" Attributes="0" KeyPath="SpellNumber.dll"/>
+    <ROW Component="System.Numerics.Vectors.dll" ComponentId="{52153DD9-5DDD-46F3-8A05-A5469998E282}" Directory_="APPDIR" Attributes="0" KeyPath="System.Numerics.Vectors.dll"/>
+    <ROW Component="VSLangProj.dll" ComponentId="{23C0571E-AE67-4D93-8ED9-1092FB0067B0}" Directory_="APPDIR" Attributes="0" KeyPath="VSLangProj.dll"/>
+    <ROW Component="VsWebSite.Interop.dll" ComponentId="{78FF48BA-14AC-4D72-A133-E9183CC2E2B4}" Directory_="APPDIR" Attributes="0" KeyPath="VsWebSite.Interop.dll"/>
+    <ROW Component="WebView2Loader.dll" ComponentId="{75A0AA18-B5E9-4FBE-8FDB-01B8535F0607}" Directory_="APPDIR" Attributes="0" KeyPath="WebView2Loader.dll"/>
+    <ROW Component="Z.EntityFramework.Extensions.dll" ComponentId="{90803F78-CA09-44F9-9911-C24DE67B4686}" Directory_="APPDIR" Attributes="0" KeyPath="Z.EntityFramework.Extensions.dll"/>
+    <ROW Component="Z.EntityFramework.Plus.EF6.dll" ComponentId="{F0F28C2F-74D8-40DC-9CE0-6BFE8E93892B}" Directory_="APPDIR" Attributes="0" KeyPath="Z.EntityFramework.Plus.EF6.dll"/>
+    <ROW Component="Z.Expressions.Eval.dll" ComponentId="{5AC762AC-7CCA-4BFB-9E09-F7E0B15B16A5}" Directory_="APPDIR" Attributes="0" KeyPath="Z.Expressions.Eval.dll"/>
+    <ROW Component="Zen.Barcode.Core.dll" ComponentId="{8462E93D-467B-4802-8919-16B479FE0222}" Directory_="APPDIR" Attributes="0" KeyPath="Zen.Barcode.Core.dll"/>
     <ROW Component="crptA5CashReciptAndPaymentsVouchers.cs" ComponentId="{05FA244B-535B-4174-B817-E9A630210312}" Directory_="PrintVoucher_Dir" Attributes="0" KeyPath="crptA5CashReciptAndPaymentsVouchers.rpt" Type="0"/>
     <ROW Component="crptA5DeletedInvoiceSlip.cs" ComponentId="{55F44579-FF27-4299-8C18-23B6A2A73498}" Directory_="DeletedReports_Dir" Attributes="0" KeyPath="crptA5DeletedInvoiceSlip.rpt" Type="0"/>
     <ROW Component="crptA5DemandOrderSlip.cs" ComponentId="{71142E0C-45B4-4957-ADCA-F00E8FC59AF5}" Directory_="Purchase_Dir" Attributes="0" KeyPath="crptA5DemandOrderSlip.rpt" Type="0"/>
@@ -139,23 +136,20 @@
     <ROW Component="crptLikeInvoices1.cs" ComponentId="{516FF4CF-3AA2-4263-8D1B-54ED7AF32A8D}" Directory_="StockAdj_Dir" Attributes="0" KeyPath="crptLikeInvoices1.rpt" Type="0"/>
     <ROW Component="crptPLCatagoryWiseSalesLikeItems.cs" ComponentId="{80FD0168-EC73-4C3C-A321-13489861FB05}" Directory_="ProfitLoseReports_Dir" Attributes="0" KeyPath="crptPLCatagoryWiseSalesLikeItems.rpt" Type="0"/>
     <ROW Component="crptProductionLikeBatchNoWise.cs" ComponentId="{4F0924E6-9793-491B-ABEA-DBF61964C14B}" Directory_="ProductionAndRMCReports_Dir" Attributes="0" KeyPath="crptProductionLikeBatchNoWise.rpt" Type="0"/>
-    <ROW Component="libgcc_s_dw21.dll" ComponentId="{0FEE0118-561D-4B9C-9FEB-665216B41822}" Directory_="APPDIR" Attributes="0" KeyPath="libgcc_s_dw21.dll"/>
-    <ROW Component="libgcc_s_seh1.dll" ComponentId="{F7A32423-48BF-431E-B414-534F97F3D67E}" Directory_="APPDIR" Attributes="256" KeyPath="libgcc_s_seh1.dll"/>
-    <ROW Component="libstdc6.dll" ComponentId="{C2307FC5-5DD7-4E83-B19D-2FA006D4B5B2}" Directory_="APPDIR" Attributes="0" KeyPath="libstdc6.dll"/>
-    <ROW Component="libwinpthread1.dll" ComponentId="{B254DD96-8B22-418F-B79C-8E369D59832E}" Directory_="APPDIR" Attributes="0" KeyPath="libwinpthread1.dll"/>
-    <ROW Component="qpdf.dll" ComponentId="{EF2453A1-396D-4655-B9AC-7919B091F89C}" Directory_="APPDIR" Attributes="0" KeyPath="qpdf.dll"/>
-    <ROW Component="stdole.dll" ComponentId="{F768904B-299A-4356-910C-9DFABC814EAD}" Directory_="APPDIR" Attributes="0" KeyPath="stdole.dll"/>
+    <ROW Component="libgcc_s_dw21.dll" ComponentId="{01E4C4D0-59D3-4EB7-88EF-43142534411E}" Directory_="APPDIR" Attributes="0" KeyPath="libgcc_s_dw21.dll"/>
+    <ROW Component="libgcc_s_seh1.dll" ComponentId="{1B053287-057E-4E03-812D-B24099CF94DD}" Directory_="APPDIR" Attributes="256" KeyPath="libgcc_s_seh1.dll"/>
+    <ROW Component="libstdc6.dll" ComponentId="{69CD389A-1519-45EC-AF61-430834ECC4BC}" Directory_="APPDIR" Attributes="0" KeyPath="libstdc6.dll"/>
+    <ROW Component="libwinpthread1.dll" ComponentId="{FDB9D318-36AD-4742-A7B4-FCE394BDEC28}" Directory_="APPDIR" Attributes="0" KeyPath="libwinpthread1.dll"/>
+    <ROW Component="qpdf.dll" ComponentId="{4477B27E-9565-45C5-AE20-1EE8A52FA287}" Directory_="APPDIR" Attributes="0" KeyPath="qpdf.dll"/>
+    <ROW Component="stdole.dll" ComponentId="{623DDE3F-61F1-408C-9E7F-63CC788E9B31}" Directory_="APPDIR" Attributes="0" KeyPath="stdole.dll"/>
     <ROW Component="x25mm.cs" ComponentId="{429E183C-A420-4FED-A090-BF57797A8884}" Directory_="QrCodeReports_Dir" Attributes="0" KeyPath="x25mm.rpt" Type="0"/>
-    <ROW Component="zlib1.dll" ComponentId="{A3F79BD8-C811-43B5-9F74-7DDA09503E53}" Directory_="APPDIR" Attributes="0" KeyPath="zlib1.dll"/>
+    <ROW Component="zlib1.dll" ComponentId="{5FDBD882-BDA6-480B-AAF9-585993130C5C}" Directory_="APPDIR" Attributes="0" KeyPath="zlib1.dll"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiFeatsComponent">
     <ROW Feature="MainFeature" Title="MainFeature" Description="Description" Display="1" Level="1" Directory_="APPDIR" Attributes="0"/>
     <ATTRIBUTE name="CurrentFeature" value="MainFeature"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiFilesComponent">
-    <ROW File="Z.Expressions.Eval.dll" Component_="Z.Expressions.Eval.dll" FileName="ZEXPRE~1.DLL|Z.Expressions.Eval.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Z.Expressions.Eval.dll" SelfReg="false"/>
-    <ROW File="Z.EntityFramework.Extensions.dll" Component_="Z.EntityFramework.Extensions.dll" FileName="ZEFEXT~1.DLL|Z.EntityFramework.Extensions.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Z.EntityFramework.Extensions.dll" SelfReg="false"/>
-    <ROW File="Z.EntityFramework.Plus.EF6.dll" Component_="Z.EntityFramework.Plus.EF6.dll" FileName="ZEFPLU~1.DLL|Z.EntityFramework.Plus.EF6.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Z.EntityFramework.Plus.EF6.dll" SelfReg="false"/>
     <ROW File="AccountrixFlow.exe" Component_="AccountrixFlow.exe" FileName="ACCOUN~1.EXE|AccountrixFlow.exe" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\AccountrixFlow.exe" SelfReg="false" DigSign="true"/>
     <ROW File="crptActivityReport.rpt" Component_="crptActivityReport.cs" FileName="CRPTAC~1.RPT|crptActivityReport.rpt" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\Reports\AccountsReports\ActivityReports\crptActivityReport.rpt" SelfReg="false"/>
     <ROW File="crptCashFlow.rpt" Component_="crptCashFlow.cs" FileName="CRPTCA~1.RPT|crptCashFlow.rpt" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\Reports\AccountsReports\CashFlow\crptCashFlow.rpt" SelfReg="false"/>
@@ -298,7 +292,9 @@
     <ROW File="EntityFramework.SqlServer.xml" Component_="AccountrixFlow.exe.config" FileName="ENTITY~1.XML|EntityFramework.SqlServer.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\EntityFramework.SqlServer.xml" SelfReg="false"/>
     <ROW File="EntityFramework.xml" Component_="AccountrixFlow.exe.config" FileName="ENTITY~2.XML|EntityFramework.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\EntityFramework.xml" SelfReg="false"/>
     <ROW File="EnvDTE.dll" Component_="EnvDTE.dll" FileName="EnvDTE.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\EnvDTE.dll" SelfReg="false"/>
+    <ROW File="EnvDTE.xml" Component_="AccountrixFlow.exe.config" FileName="EnvDTE.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\EnvDTE.xml" SelfReg="false"/>
     <ROW File="EnvDTE80.dll" Component_="EnvDTE80.dll" FileName="EnvDTE80.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\EnvDTE80.dll" SelfReg="false"/>
+    <ROW File="EnvDTE80.xml" Component_="AccountrixFlow.exe.config" FileName="EnvDTE80.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\EnvDTE80.xml" SelfReg="false"/>
     <ROW File="ExcelDataReader.DataSet.dll" Component_="ExcelDataReader.DataSet.dll" FileName="EXCELD~1.DLL|ExcelDataReader.DataSet.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\ExcelDataReader.DataSet.dll" SelfReg="false"/>
     <ROW File="ExcelDataReader.DataSet.pdb" Component_="ExcelDataReader.DataSet.dll" FileName="EXCELD~1.PDB|ExcelDataReader.DataSet.pdb" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\ExcelDataReader.DataSet.pdb" SelfReg="false"/>
     <ROW File="ExcelDataReader.DataSet.xml" Component_="AccountrixFlow.exe.config" FileName="EXCELD~1.XML|ExcelDataReader.DataSet.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\ExcelDataReader.DataSet.xml" SelfReg="false"/>
@@ -309,12 +305,9 @@
     <ROW File="libgcc_s_seh1.dll" Component_="libgcc_s_seh1.dll" FileName="LIBGCC~2.DLL|libgcc_s_seh-1.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\libgcc_s_seh-1.dll" SelfReg="false"/>
     <ROW File="libstdc6.dll" Component_="libstdc6.dll" FileName="LIBSTD~1.DLL|libstdc++-6.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\libstdc++-6.dll" SelfReg="false"/>
     <ROW File="libwinpthread1.dll" Component_="libwinpthread1.dll" FileName="LIBWIN~1.DLL|libwinpthread-1.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\libwinpthread-1.dll" SelfReg="false"/>
-    <ROW File="Microsoft.VisualStudio.OLE.Interop.dll" Component_="Microsoft.VisualStudio.OLE.Interop.dll" FileName="MICROS~1.DLL|Microsoft.VisualStudio.OLE.Interop.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll" SelfReg="false"/>
-    <ROW File="Microsoft.VisualStudio.Shell.Interop.dll" Component_="Microsoft.VisualStudio.Shell.Interop.dll" FileName="MICROS~2.DLL|Microsoft.VisualStudio.Shell.Interop.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll" SelfReg="false"/>
-    <ROW File="Microsoft.VisualStudio.TextManager.Interop.dll" Component_="Microsoft.VisualStudio.TextManager.Interop.dll" FileName="MICROS~3.DLL|Microsoft.VisualStudio.TextManager.Interop.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll" SelfReg="false"/>
-    <ROW File="Microsoft.Web.WebView2.Core.dll" Component_="Microsoft.Web.WebView2.Core.dll" FileName="MICROS~4.DLL|Microsoft.Web.WebView2.Core.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Microsoft.Web.WebView2.Core.dll" SelfReg="false"/>
+    <ROW File="Microsoft.Web.WebView2.Core.dll" Component_="Microsoft.Web.WebView2.Core.dll" FileName="MICROS~1.DLL|Microsoft.Web.WebView2.Core.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Microsoft.Web.WebView2.Core.dll" SelfReg="false"/>
     <ROW File="Microsoft.Web.WebView2.Core.xml" Component_="AccountrixFlow.exe.config" FileName="MICROS~1.XML|Microsoft.Web.WebView2.Core.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Microsoft.Web.WebView2.Core.xml" SelfReg="false"/>
-    <ROW File="Microsoft.Web.WebView2.WinForms.dll" Component_="Microsoft.Web.WebView2.WinForms.dll" FileName="MICROS~5.DLL|Microsoft.Web.WebView2.WinForms.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Microsoft.Web.WebView2.WinForms.dll" SelfReg="false"/>
+    <ROW File="Microsoft.Web.WebView2.WinForms.dll" Component_="Microsoft.Web.WebView2.WinForms.dll" FileName="MICROS~2.DLL|Microsoft.Web.WebView2.WinForms.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Microsoft.Web.WebView2.WinForms.dll" SelfReg="false"/>
     <ROW File="Microsoft.Web.WebView2.WinForms.xml" Component_="AccountrixFlow.exe.config" FileName="MICROS~2.XML|Microsoft.Web.WebView2.WinForms.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Microsoft.Web.WebView2.WinForms.xml" SelfReg="false"/>
     <ROW File="Newtonsoft.Json.dll" Component_="Newtonsoft.Json.dll" FileName="NEWTON~1.DLL|Newtonsoft.Json.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Newtonsoft.Json.dll" SelfReg="false"/>
     <ROW File="Newtonsoft.Json.pdb" Component_="Newtonsoft.Json.dll" FileName="NEWTON~1.PDB|Newtonsoft.Json.pdb" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Newtonsoft.Json.pdb" SelfReg="false"/>
@@ -332,13 +325,18 @@
     <ROW File="System.Numerics.Vectors.dll" Component_="System.Numerics.Vectors.dll" FileName="SYSTEM~1.DLL|System.Numerics.Vectors.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\System.Numerics.Vectors.dll" SelfReg="false"/>
     <ROW File="System.Numerics.Vectors.xml" Component_="AccountrixFlow.exe.config" FileName="SYSTEM~1.XML|System.Numerics.Vectors.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\System.Numerics.Vectors.xml" SelfReg="false"/>
     <ROW File="VSLangProj.dll" Component_="VSLangProj.dll" FileName="VSLANG~1.DLL|VSLangProj.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\VSLangProj.dll" SelfReg="false"/>
+    <ROW File="VSLangProj.xml" Component_="AccountrixFlow.exe.config" FileName="VSLANG~1.XML|VSLangProj.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\VSLangProj.xml" SelfReg="false"/>
     <ROW File="VsWebSite.Interop.dll" Component_="VsWebSite.Interop.dll" FileName="VSWEBS~1.DLL|VsWebSite.Interop.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\VsWebSite.Interop.dll" SelfReg="false"/>
+    <ROW File="VsWebSite.Interop.xml" Component_="AccountrixFlow.exe.config" FileName="VSWEBS~1.XML|VsWebSite.Interop.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\VsWebSite.Interop.xml" SelfReg="false"/>
     <ROW File="WebView2Loader.dll" Component_="WebView2Loader.dll" FileName="WEBVIE~1.DLL|WebView2Loader.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\WebView2Loader.dll" SelfReg="false"/>
+    <ROW File="Z.EntityFramework.Extensions.dll" Component_="Z.EntityFramework.Extensions.dll" FileName="ZENTIT~1.DLL|Z.EntityFramework.Extensions.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Z.EntityFramework.Extensions.dll" SelfReg="false"/>
+    <ROW File="Z.EntityFramework.Extensions.xml" Component_="AccountrixFlow.exe.config" FileName="ZENTIT~1.XML|Z.EntityFramework.Extensions.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Z.EntityFramework.Extensions.xml" SelfReg="false"/>
+    <ROW File="Z.EntityFramework.Plus.EF6.dll" Component_="Z.EntityFramework.Plus.EF6.dll" FileName="ZENTIT~2.DLL|Z.EntityFramework.Plus.EF6.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Z.EntityFramework.Plus.EF6.dll" SelfReg="false"/>
+    <ROW File="Z.EntityFramework.Plus.EF6.xml" Component_="AccountrixFlow.exe.config" FileName="ZENTIT~2.XML|Z.EntityFramework.Plus.EF6.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Z.EntityFramework.Plus.EF6.xml" SelfReg="false"/>
+    <ROW File="Z.Expressions.Eval.dll" Component_="Z.Expressions.Eval.dll" FileName="ZEXPRE~1.DLL|Z.Expressions.Eval.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Z.Expressions.Eval.dll" SelfReg="false"/>
+    <ROW File="Z.Expressions.Eval.xml" Component_="AccountrixFlow.exe.config" FileName="ZEXPRE~1.XML|Z.Expressions.Eval.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Z.Expressions.Eval.xml" SelfReg="false"/>
     <ROW File="Zen.Barcode.Core.dll" Component_="Zen.Barcode.Core.dll" FileName="ZENBAR~1.DLL|Zen.Barcode.Core.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Zen.Barcode.Core.dll" SelfReg="false"/>
     <ROW File="zlib1.dll" Component_="zlib1.dll" FileName="zlib1.dll" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\zlib1.dll" SelfReg="false"/>
-    <ROW File="Z.EntityFramework.Extensions.xml" Component_="AccountrixFlow.exe.config" FileName="ZENTIT~1.XML|Z.EntityFramework.Extensions.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Z.EntityFramework.Extensions.xml" SelfReg="false"/>
-    <ROW File="Z.EntityFramework.Plus.EF6.xml" Component_="AccountrixFlow.exe.config" FileName="ZENTIT~2.XML|Z.EntityFramework.Plus.EF6.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Z.EntityFramework.Plus.EF6.xml" SelfReg="false"/>
-    <ROW File="Z.Expressions.Eval.xml" Component_="AccountrixFlow.exe.config" FileName="ZEXPRE~1.XML|Z.Expressions.Eval.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\Erp\Erp\bin\Debug\Z.Expressions.Eval.xml" SelfReg="false"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.BuildComponent">
     <ROW BuildKey="AnyCPU_Debug" BuildName="AnyCPU_Debug" BuildOrder="1" BuildType="0" Languages="en_GB" InstallationType="4" UseLargeSchema="true"/>
@@ -411,9 +409,6 @@
     <ROW Action="SET_TARGETDIR_TO_APPDIR" Type="51" Source="TARGETDIR" Target="[APPDIR]"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiFeatCompsComponent">
-    <ROW Feature_="MainFeature" Component_="Z.Expressions.Eval.dll"/>
-    <ROW Feature_="MainFeature" Component_="Z.EntityFramework.Extensions.dll"/>
-    <ROW Feature_="MainFeature" Component_="Z.EntityFramework.Plus.EF6.dll"/>
     <ROW Feature_="MainFeature" Component_="APPDIR"/>
     <ROW Feature_="MainFeature" Component_="ProductInformation"/>
     <ROW Feature_="MainFeature" Component_="AccountrixFlow.exe"/>
@@ -470,9 +465,6 @@
     <ROW Feature_="MainFeature" Component_="libgcc_s_seh1.dll"/>
     <ROW Feature_="MainFeature" Component_="libstdc6.dll"/>
     <ROW Feature_="MainFeature" Component_="libwinpthread1.dll"/>
-    <ROW Feature_="MainFeature" Component_="Microsoft.VisualStudio.OLE.Interop.dll"/>
-    <ROW Feature_="MainFeature" Component_="Microsoft.VisualStudio.Shell.Interop.dll"/>
-    <ROW Feature_="MainFeature" Component_="Microsoft.VisualStudio.TextManager.Interop.dll"/>
     <ROW Feature_="MainFeature" Component_="Microsoft.Web.WebView2.Core.dll"/>
     <ROW Feature_="MainFeature" Component_="Microsoft.Web.WebView2.WinForms.dll"/>
     <ROW Feature_="MainFeature" Component_="Newtonsoft.Json.dll"/>
@@ -488,6 +480,9 @@
     <ROW Feature_="MainFeature" Component_="VSLangProj.dll"/>
     <ROW Feature_="MainFeature" Component_="VsWebSite.Interop.dll"/>
     <ROW Feature_="MainFeature" Component_="WebView2Loader.dll"/>
+    <ROW Feature_="MainFeature" Component_="Z.EntityFramework.Extensions.dll"/>
+    <ROW Feature_="MainFeature" Component_="Z.EntityFramework.Plus.EF6.dll"/>
+    <ROW Feature_="MainFeature" Component_="Z.Expressions.Eval.dll"/>
     <ROW Feature_="MainFeature" Component_="Zen.Barcode.Core.dll"/>
     <ROW Feature_="MainFeature" Component_="zlib1.dll"/>
   </COMPONENT>
