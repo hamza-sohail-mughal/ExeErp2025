@@ -11,7 +11,7 @@
                               "- \"Starts With\" ON ho to Multi-word Search automatically disable ho jata hai, taake dono search modes mein confusion na ho.",
                               "- Search settings Shop Info mein save hoti hain aur Sale item-search screen par apply hoti hain.",
                               "",
-                              "Version: 1.8.6.4",
+                              "Version: 1.8.7.0",
                               "Update Date: 02-12-2026"
                           ],
     "releaseNotes":  "Sale item searching ko zyada clear aur flexible banaya gaya hai:\r\n\r\n- Shop Info > Sale Screen mein Multi-word Search ka naya option add kiya gaya hai. Yeh default ON hai.\r\n- Multi-word Search se alag-alag likhe hue words kisi bhi order mein match ho sakte hain. Misal: \"chain ket gmc\" se \"Chain Ket CD70 GMC\" mil jayega.\r\n- \"Starts With\" option ka naam short aur asaan kar diya gaya hai: \"Search sirf naam/code ke shuru se karein\".\r\n- \"Starts With\" ON ho to Multi-word Search automatically disable ho jata hai, taake dono search modes mein confusion na ho.\r\n- Search settings Shop Info mein save hoti hain aur Sale item-search screen par apply hoti hain.\r\n\r\nVersion: 1.8.6.4\r\nUpdate Date: 02-12-2026"
