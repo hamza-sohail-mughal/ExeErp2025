@@ -1,10 +1,7 @@
-Sale item searching ko zyada clear aur flexible banaya gaya hai:
+- Shop Info: Reprint Policy ko Sale Screen mein shift kiya gaya aur Invoice Templates tab remove kiya gaya.
+- Business settings ab direct database mein save hoti hain (local settings se DB switches hata diye gaye).
+- Sale Invoice (Thermal aur A4/A5) par bada Reprint card hata kar SALE INVOICE ke saath chhote font mein sirf "REPRINT #N" show kiya gaya hai.
+- Reprint Policy ab Print ke saath Preview (View) aur WhatsApp par bhi apply hoti hai.
 
-- Shop Info > Sale Screen mein Multi-word Search ka naya option add kiya gaya hai. Yeh default ON hai.
-- Multi-word Search se alag-alag likhe hue words kisi bhi order mein match ho sakte hain. Misal: "chain ket gmc" se "Chain Ket CD70 GMC" mil jayega.
-- "Starts With" option ka naam short aur asaan kar diya gaya hai: "Search sirf naam/code ke shuru se karein".
-- "Starts With" ON ho to Multi-word Search automatically disable ho jata hai, taake dono search modes mein confusion na ho.
-- Search settings Shop Info mein save hoti hain aur Sale item-search screen par apply hoti hain.
-
-Version: 1.8.6.4
-Update Date: 02-12-2026
+Version: 1.8.6.5
+Update Date: 07-12-2026
